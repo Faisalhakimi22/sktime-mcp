@@ -2,6 +2,14 @@
 
 **[Read the Documentation](http://sktime.github.io/sktime-mcp/)** | **[PyPI Package](https://pypi.org/project/sktime-mcp/0.1.0/)**
 
+> **About this fork:** `sktime-mcp` is a community project built collaboratively under the `sktime` org.
+> This repository is my fork of it, kept because I contributed the
+> [`recommend_forecaster` tool](https://github.com/Faisalhakimi22/sktime-mcp/commit/689863a32ae5f82a29d6fdd3d35f113d7a10d108)
+> — an MCP tool that lets an LLM ask "which forecaster should I use for this data/task?" and get a
+> ranked, registry-backed recommendation instead of guessing from training data. The rest of this
+> README documents the full upstream project, not solely my work; see the commit link above for the
+> exact diff I authored. For the canonical, actively-maintained version, see the upstream `sktime`
+> org repository.
 
 **MCP (Model Context Protocol) layer for sktime - Registry-Driven for LLMs**
 
